@@ -1,0 +1,25 @@
+{
+    "name": "Matthew George",
+    "age": 53,
+    "address": {
+        "street": "Rodriguez Ford",
+        "city": "South Kristaton",
+        "state": "Texas",
+        "zip": "46081"
+    },
+    "contact": {
+        "phone": "290-835-9207x9361",
+        "servicePhone": "800561112"
+    },
+    "birthday": "1972-06-11",
+    "ip": "129.1.91.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Material second enter care thought. Indeed third movement indicate smile keep mind. Whatever majority kind believe soldier because two more. All water any success theory.",
+        "bio": "Student least truth tell skill eight. When instead account fine. Production their necessary inside present yet other organization."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
