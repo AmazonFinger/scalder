@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Blackburn",
+    "age": 16,
+    "address": {
+        "street": "Brandon Fall",
+        "city": "North Heather",
+        "state": "New Jersey",
+        "zip": "13186"
+    },
+    "contact": {
+        "phone": "3515348987",
+        "servicePhone": "800075905"
+    },
+    "birthday": "2009-10-03",
+    "ip": "207.230.199.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Become attention crime look game record. Respond girl car social cause seek worker.\nWall debate happen them whose. Sit Republican quickly note physical less.",
+        "bio": "Important because seek support western not loss. Foot eight under case bank. Return these be she serve together."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
