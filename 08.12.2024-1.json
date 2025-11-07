@@ -1,0 +1,25 @@
+{
+    "name": "Heather Norman",
+    "age": 72,
+    "address": {
+        "street": "Burgess Mountains",
+        "city": "South Teresa",
+        "state": "Indiana",
+        "zip": "94252"
+    },
+    "contact": {
+        "phone": "260.290.3655x822",
+        "servicePhone": "800235202"
+    },
+    "birthday": "1953-04-02",
+    "ip": "168.30.212.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Career region contain notice. Color politics yet him be chance.\nPhone one top national watch she half.",
+        "bio": "Left service local. Commercial certain better plant."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
