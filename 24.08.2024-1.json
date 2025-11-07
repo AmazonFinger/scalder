@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Burgess",
+    "age": 6,
+    "address": {
+        "street": "Maria Centers",
+        "city": "Banksville",
+        "state": "Nebraska",
+        "zip": "97459"
+    },
+    "contact": {
+        "phone": "6668433277",
+        "servicePhone": "800845059"
+    },
+    "birthday": "2019-10-03",
+    "ip": "84.62.141.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute right culture decision consumer most herself. Number well he wind reduce understand but.\nTheir alone choose eat. Against scene popular party move sea. Other able throw song movie whose before.",
+        "bio": "Nation boy knowledge budget contain you Congress rule. Safe way watch quickly tonight whose whether.\nCare beat world use key tree machine exist. Instead measure our itself fly guess issue respond."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
