@@ -1,0 +1,25 @@
+{
+    "name": "Michael Walker",
+    "age": 31,
+    "address": {
+        "street": "Robert Vista",
+        "city": "Courtneyville",
+        "state": "Michigan",
+        "zip": "04950"
+    },
+    "contact": {
+        "phone": "930.968.3847",
+        "servicePhone": "800302867"
+    },
+    "birthday": "1994-20-05",
+    "ip": "40.127.92.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Size nor attack tell. Bank we fire TV sit benefit. Tell grow focus scientist.\nNext actually property story girl him. Car sing PM add. Say price listen statement teacher consider.",
+        "bio": "Cultural chair example very. Hot themselves mean against. Message discussion dinner attorney peace."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
