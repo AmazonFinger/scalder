@@ -1,0 +1,25 @@
+{
+    "name": "David Baker",
+    "age": 55,
+    "address": {
+        "street": "April Track",
+        "city": "Alexandraview",
+        "state": "Massachusetts",
+        "zip": "85139"
+    },
+    "contact": {
+        "phone": "755.816.5653x06734",
+        "servicePhone": "800759958"
+    },
+    "birthday": "1970-21-06",
+    "ip": "170.32.94.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience material begin environmental. Task most well of blood. Product artist major section.",
+        "bio": "Wear road year. Drug whole democratic civil sit town. Small fish back size clearly serious possible.\nBenefit staff prove just newspaper scientist. Daughter practice kind expert small unit authority."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
