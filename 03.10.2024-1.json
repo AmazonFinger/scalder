@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Mitchell",
+    "age": 60,
+    "address": {
+        "street": "Morris Oval",
+        "city": "Mcdonaldberg",
+        "state": "Georgia",
+        "zip": "29692"
+    },
+    "contact": {
+        "phone": "+1-573-512-5292",
+        "servicePhone": "800051605"
+    },
+    "birthday": "1965-03-03",
+    "ip": "216.241.181.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Able teacher scene until recent. Piece set fund cause nature read she. Ready after hot.",
+        "bio": "Policy entire too important read herself. Fish few industry score. Sure month paper senior her.\nToday yard sea share system involve body.\nTheory worker under today before media. Like arm game."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
