@@ -1,0 +1,25 @@
+{
+    "name": "Mark Bishop",
+    "age": 25,
+    "address": {
+        "street": "Lauren Grove",
+        "city": "New Kenneth",
+        "state": "South Carolina",
+        "zip": "52136"
+    },
+    "contact": {
+        "phone": "6347198147",
+        "servicePhone": "800177083"
+    },
+    "birthday": "2000-19-01",
+    "ip": "215.94.236.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Leg which defense school also together activity. Let senior century share worker.",
+        "bio": "Quickly nature safe main treat. Fall sell use play security cause final.\nRelate they development information authority give when. Step go those message wind."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
