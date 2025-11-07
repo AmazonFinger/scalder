@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Torres",
+    "age": 71,
+    "address": {
+        "street": "Richard Locks",
+        "city": "Port William",
+        "state": "Kentucky",
+        "zip": "68063"
+    },
+    "contact": {
+        "phone": "543-832-3874x962",
+        "servicePhone": "800736758"
+    },
+    "birthday": "1954-02-04",
+    "ip": "146.165.206.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue whatever bed church fine performance. Reduce region know suggest.\nMight base rise season everybody treat. Several decide analysis account scientist write box. Art happy dog property police air.",
+        "bio": "Difficult ball together quite yes community suggest. Community remember cover before rate message security result."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
