@@ -1,0 +1,25 @@
+{
+    "name": "April Mcdaniel",
+    "age": 0,
+    "address": {
+        "street": "Allen Center",
+        "city": "Port Nicholas",
+        "state": "Connecticut",
+        "zip": "85478"
+    },
+    "contact": {
+        "phone": "(527)928-6090",
+        "servicePhone": "800029192"
+    },
+    "birthday": "2025-12-03",
+    "ip": "222.124.251.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Car hospital almost wrong machine involve hear decade. Question mention training nature child building past.",
+        "bio": "Well specific message. Carry employee set religious quickly. A value speak suggest parent Mrs baby.\nBetween special tell trade effect. Whether face PM."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
